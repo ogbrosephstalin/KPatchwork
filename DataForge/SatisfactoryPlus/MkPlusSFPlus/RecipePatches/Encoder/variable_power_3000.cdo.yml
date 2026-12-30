@@ -5,6 +5,7 @@ patches:
       - /SatisfactoryPlus/Content/Recipes/QuantumEncoder/Recipe_Encoder_NeuralQuantumProcessor.Recipe_Encoder_NeuralQuantumProcessor_C
       - /SatisfactoryPlus/Content/Recipes/QuantumEncoder/Recipe_Encoder_QuantumOscillator.Recipe_Encoder_QuantumOscillator_C
       - /SatisfactoryPlus/Content/Recipes/QuantumEncoder/Recipe_Encoder_SyntheticPowerShard.Recipe_Encoder_SyntheticPowerShard_C
+      - /SatisfactoryPlus/Content/Recipes/QuantumEncoder/Recipe_Encoder_HyperBoosterMatrix.Recipe_Encoder_HyperBoosterMatrix_C
     properties:
       - path: mVariablePowerConsumptionConstant
         value: 0.000000
